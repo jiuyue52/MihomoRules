@@ -2,9 +2,9 @@
   "schema_version": 1,
   "summary": {
     "source_files": 71,
-    "candidate_rules": 404459,
-    "kept_domain_rules": 395289,
-    "kept_ipcidr_rules": 8694,
+    "candidate_rules": 404523,
+    "kept_domain_rules": 395351,
+    "kept_ipcidr_rules": 8696,
     "dropped_rules": 476,
     "mrs_files": 59
   },
@@ -143,8 +143,8 @@
     },
     {
       "source": "domainset/reject.txt",
-      "candidate_rules": 146111,
-      "kept_domain_rules": 146110,
+      "candidate_rules": 146185,
+      "kept_domain_rules": 146184,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 1,
       "dropped": {
@@ -159,14 +159,14 @@
         {
           "behavior": "domain",
           "path": "domainset/reject.mrs",
-          "input_rules": 146110
+          "input_rules": 146184
         }
       ]
     },
     {
       "source": "domainset/reject_extra.txt",
-      "candidate_rules": 93912,
-      "kept_domain_rules": 93911,
+      "candidate_rules": 93900,
+      "kept_domain_rules": 93899,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 1,
       "dropped": {
@@ -181,7 +181,7 @@
         {
           "behavior": "domain",
           "path": "domainset/reject_extra.mrs",
-          "input_rules": 93911
+          "input_rules": 93899
         }
       ]
     },
@@ -1373,16 +1373,16 @@
     },
     {
       "source": "ip/china_ip_ipv6.txt",
-      "candidate_rules": 3449,
+      "candidate_rules": 3451,
       "kept_domain_rules": 0,
-      "kept_ipcidr_rules": 3449,
+      "kept_ipcidr_rules": 3451,
       "dropped_rules": 0,
       "dropped": {},
       "outputs": [
         {
           "behavior": "ipcidr",
           "path": "ip/china_ip_ipv6.mrs",
-          "input_rules": 3449
+          "input_rules": 3451
         }
       ]
     },
