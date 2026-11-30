@@ -2,54 +2,40 @@
   "schema_version": 1,
   "summary": {
     "source_files": 71,
-    "candidate_rules": 405034,
-    "kept_domain_rules": 395867,
-    "kept_ipcidr_rules": 8691,
-    "dropped_rules": 476,
-    "mrs_files": 59
+    "candidate_rules": 404198,
+    "kept_domain_rules": 395095,
+    "kept_ipcidr_rules": 8689,
+    "dropped_rules": 414,
+    "mrs_files": 79
   },
   "files": [
     {
       "source": "domainset/apple_cdn.txt",
       "candidate_rules": 160,
-      "kept_domain_rules": 159,
+      "kept_domain_rules": 160,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "domain",
           "path": "domainset/apple_cdn.mrs",
-          "input_rules": 159
+          "input_rules": 160
         }
       ]
     },
     {
       "source": "domainset/cdn.txt",
       "candidate_rules": 4697,
-      "kept_domain_rules": 4696,
+      "kept_domain_rules": 4697,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "domain",
           "path": "domainset/cdn.mrs",
-          "input_rules": 4696
+          "input_rules": 4697
         }
       ]
     },
@@ -78,132 +64,90 @@
     {
       "source": "domainset/download.txt",
       "candidate_rules": 1969,
-      "kept_domain_rules": 1968,
+      "kept_domain_rules": 1969,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "domain",
           "path": "domainset/download.mrs",
-          "input_rules": 1968
+          "input_rules": 1969
         }
       ]
     },
     {
       "source": "domainset/game-download.txt",
       "candidate_rules": 53,
-      "kept_domain_rules": 52,
+      "kept_domain_rules": 53,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "domain",
           "path": "domainset/game-download.mrs",
-          "input_rules": 52
+          "input_rules": 53
         }
       ]
     },
     {
       "source": "domainset/icloud_private_relay.txt",
       "candidate_rules": 7,
-      "kept_domain_rules": 6,
+      "kept_domain_rules": 7,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "domain",
           "path": "domainset/icloud_private_relay.mrs",
-          "input_rules": 6
+          "input_rules": 7
         }
       ]
     },
     {
       "source": "domainset/reject.txt",
-      "candidate_rules": 146491,
-      "kept_domain_rules": 146490,
+      "candidate_rules": 145940,
+      "kept_domain_rules": 145940,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "domain",
           "path": "domainset/reject.mrs",
-          "input_rules": 146490
+          "input_rules": 145940
         }
       ]
     },
     {
       "source": "domainset/reject_extra.txt",
-      "candidate_rules": 94070,
-      "kept_domain_rules": 94069,
+      "candidate_rules": 93781,
+      "kept_domain_rules": 93781,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "domain",
           "path": "domainset/reject_extra.mrs",
-          "input_rules": 94069
+          "input_rules": 93781
         }
       ]
     },
     {
       "source": "domainset/reject_phishing.txt",
-      "candidate_rules": 141543,
-      "kept_domain_rules": 141542,
+      "candidate_rules": 141539,
+      "kept_domain_rules": 141539,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "domain",
           "path": "domainset/reject_phishing.mrs",
-          "input_rules": 141542
+          "input_rules": 141539
         }
       ]
     },
@@ -219,16 +163,16 @@
     {
       "source": "domainset/speedtest.txt",
       "candidate_rules": 3518,
-      "kept_domain_rules": 3513,
+      "kept_domain_rules": 3514,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 5,
+      "dropped_rules": 4,
       "dropped": {
         "skk_marker": {
-          "count": 5,
+          "count": 4,
           "examples": [
             "7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe",
-            "7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe",
-            "7h1s_rul35et_i5_mad3_by_5ukk4w-ruleset.skk.moe"
+            "7h1s_rul35et_i5_mad3_by_5ukk4w-ruleset.skk.moe",
+            "th1s_rule5et_1s_m4d3_by_5ukk4w_ruleset.skk.moe"
           ]
         }
       },
@@ -236,23 +180,17 @@
         {
           "behavior": "domain",
           "path": "domainset/speedtest.mrs",
-          "input_rules": 3513
+          "input_rules": 3514
         }
       ]
     },
     {
       "source": "non_ip/ai.txt",
-      "candidate_rules": 59,
-      "kept_domain_rules": 56,
+      "candidate_rules": 60,
+      "kept_domain_rules": 58,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 3,
+      "dropped_rules": 2,
       "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        },
         "unsupported_rule_type:DOMAIN-KEYWORD": {
           "count": 2,
           "examples": [
@@ -265,7 +203,7 @@
         {
           "behavior": "domain",
           "path": "non_ip/ai.mrs",
-          "input_rules": 56
+          "input_rules": 58
         }
       ]
     },
@@ -281,60 +219,40 @@
     {
       "source": "non_ip/apple_cn.txt",
       "candidate_rules": 10,
-      "kept_domain_rules": 9,
+      "kept_domain_rules": 10,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "domain",
           "path": "non_ip/apple_cn.mrs",
-          "input_rules": 9
+          "input_rules": 10
         }
       ]
     },
     {
       "source": "non_ip/apple_intelligence.txt",
       "candidate_rules": 6,
-      "kept_domain_rules": 5,
+      "kept_domain_rules": 6,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "domain",
           "path": "non_ip/apple_intelligence.mrs",
-          "input_rules": 5
+          "input_rules": 6
         }
       ]
     },
     {
       "source": "non_ip/apple_services.txt",
       "candidate_rules": 26,
-      "kept_domain_rules": 16,
+      "kept_domain_rules": 17,
       "kept_ipcidr_rules": 1,
-      "dropped_rules": 9,
+      "dropped_rules": 8,
       "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        },
         "unsupported_rule_type:PROCESS-NAME": {
           "count": 8,
           "examples": [
@@ -348,7 +266,7 @@
         {
           "behavior": "domain",
           "path": "non_ip/apple_services.mrs",
-          "input_rules": 16
+          "input_rules": 17
         },
         {
           "behavior": "ipcidr",
@@ -360,16 +278,10 @@
     {
       "source": "non_ip/cdn.txt",
       "candidate_rules": 86,
-      "kept_domain_rules": 5,
+      "kept_domain_rules": 6,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 81,
+      "dropped_rules": 80,
       "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        },
         "unsupported_domain_wildcard": {
           "count": 60,
           "examples": [
@@ -391,39 +303,32 @@
         {
           "behavior": "domain",
           "path": "non_ip/cdn.mrs",
-          "input_rules": 5
+          "input_rules": 6
         }
       ]
     },
     {
       "source": "non_ip/cloudmounter.txt",
       "candidate_rules": 1,
-      "kept_domain_rules": 0,
+      "kept_domain_rules": 1,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
+      "dropped_rules": 0,
+      "dropped": {},
+      "outputs": [
+        {
+          "behavior": "domain",
+          "path": "non_ip/cloudmounter.mrs",
+          "input_rules": 1
         }
-      },
-      "outputs": []
+      ]
     },
     {
       "source": "non_ip/direct.txt",
       "candidate_rules": 219,
-      "kept_domain_rules": 173,
+      "kept_domain_rules": 174,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 46,
+      "dropped_rules": 45,
       "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        },
         "unsupported_rule_type:DOMAIN-KEYWORD": {
           "count": 9,
           "examples": [
@@ -445,23 +350,17 @@
         {
           "behavior": "domain",
           "path": "non_ip/direct.mrs",
-          "input_rules": 173
+          "input_rules": 174
         }
       ]
     },
     {
       "source": "non_ip/domestic.txt",
       "candidate_rules": 873,
-      "kept_domain_rules": 871,
+      "kept_domain_rules": 872,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 2,
+      "dropped_rules": 1,
       "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        },
         "unsupported_domain_wildcard": {
           "count": 1,
           "examples": [
@@ -473,23 +372,17 @@
         {
           "behavior": "domain",
           "path": "non_ip/domestic.mrs",
-          "input_rules": 871
+          "input_rules": 872
         }
       ]
     },
     {
       "source": "non_ip/domestic_cdn.txt",
-      "candidate_rules": 22,
-      "kept_domain_rules": 20,
+      "candidate_rules": 31,
+      "kept_domain_rules": 30,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 2,
+      "dropped_rules": 1,
       "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        },
         "unsupported_domain_wildcard": {
           "count": 1,
           "examples": [
@@ -501,23 +394,17 @@
         {
           "behavior": "domain",
           "path": "non_ip/domestic_cdn.mrs",
-          "input_rules": 20
+          "input_rules": 30
         }
       ]
     },
     {
       "source": "non_ip/download.txt",
       "candidate_rules": 10,
-      "kept_domain_rules": 0,
+      "kept_domain_rules": 1,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 10,
+      "dropped_rules": 9,
       "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        },
         "unsupported_domain_wildcard": {
           "count": 9,
           "examples": [
@@ -527,43 +414,36 @@
           ]
         }
       },
-      "outputs": []
+      "outputs": [
+        {
+          "behavior": "domain",
+          "path": "non_ip/download.mrs",
+          "input_rules": 1
+        }
+      ]
     },
     {
       "source": "non_ip/gitlab.txt",
       "candidate_rules": 2,
-      "kept_domain_rules": 1,
+      "kept_domain_rules": 2,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "domain",
           "path": "non_ip/gitlab.mrs",
-          "input_rules": 1
+          "input_rules": 2
         }
       ]
     },
     {
       "source": "non_ip/global.txt",
       "candidate_rules": 1276,
-      "kept_domain_rules": 1266,
+      "kept_domain_rules": 1267,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 10,
+      "dropped_rules": 9,
       "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        },
         "unsupported_rule_type:DOMAIN-KEYWORD": {
           "count": 9,
           "examples": [
@@ -577,7 +457,7 @@
         {
           "behavior": "domain",
           "path": "non_ip/global.mrs",
-          "input_rules": 1266
+          "input_rules": 1267
         }
       ]
     },
@@ -593,38 +473,25 @@
     {
       "source": "non_ip/lan.txt",
       "candidate_rules": 50,
-      "kept_domain_rules": 49,
+      "kept_domain_rules": 50,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "domain",
           "path": "non_ip/lan.mrs",
-          "input_rules": 49
+          "input_rules": 50
         }
       ]
     },
     {
       "source": "non_ip/microsoft.txt",
       "candidate_rules": 84,
-      "kept_domain_rules": 80,
+      "kept_domain_rules": 81,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 4,
+      "dropped_rules": 3,
       "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        },
         "unsupported_rule_type:DOMAIN-KEYWORD": {
           "count": 3,
           "examples": [
@@ -638,45 +505,32 @@
         {
           "behavior": "domain",
           "path": "non_ip/microsoft.mrs",
-          "input_rules": 80
+          "input_rules": 81
         }
       ]
     },
     {
       "source": "non_ip/microsoft_cdn.txt",
       "candidate_rules": 51,
-      "kept_domain_rules": 50,
+      "kept_domain_rules": 51,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "domain",
           "path": "non_ip/microsoft_cdn.mrs",
-          "input_rules": 50
+          "input_rules": 51
         }
       ]
     },
     {
       "source": "non_ip/my_direct.txt",
       "candidate_rules": 3,
-      "kept_domain_rules": 1,
+      "kept_domain_rules": 2,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 2,
+      "dropped_rules": 1,
       "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        },
         "unsupported_rule_type:PROCESS-NAME": {
           "count": 1,
           "examples": [
@@ -688,89 +542,62 @@
         {
           "behavior": "domain",
           "path": "non_ip/my_direct.mrs",
-          "input_rules": 1
+          "input_rules": 2
         }
       ]
     },
     {
       "source": "non_ip/my_git.txt",
       "candidate_rules": 8,
-      "kept_domain_rules": 7,
+      "kept_domain_rules": 8,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "domain",
           "path": "non_ip/my_git.mrs",
-          "input_rules": 7
+          "input_rules": 8
         }
       ]
     },
     {
       "source": "non_ip/my_plus.txt",
       "candidate_rules": 16,
-      "kept_domain_rules": 15,
+      "kept_domain_rules": 16,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "domain",
           "path": "non_ip/my_plus.mrs",
-          "input_rules": 15
+          "input_rules": 16
         }
       ]
     },
     {
       "source": "non_ip/my_proxy.txt",
       "candidate_rules": 17,
-      "kept_domain_rules": 16,
+      "kept_domain_rules": 17,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "domain",
           "path": "non_ip/my_proxy.mrs",
-          "input_rules": 16
+          "input_rules": 17
         }
       ]
     },
     {
       "source": "non_ip/my_reject.txt",
       "candidate_rules": 55,
-      "kept_domain_rules": 44,
+      "kept_domain_rules": 45,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 11,
+      "dropped_rules": 10,
       "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        },
         "unsupported_rule_type:DOMAIN-KEYWORD": {
           "count": 4,
           "examples": [
@@ -798,23 +625,17 @@
         {
           "behavior": "domain",
           "path": "non_ip/my_reject.mrs",
-          "input_rules": 44
+          "input_rules": 45
         }
       ]
     },
     {
       "source": "non_ip/my_tw.txt",
       "candidate_rules": 13,
-      "kept_domain_rules": 8,
+      "kept_domain_rules": 9,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 5,
+      "dropped_rules": 4,
       "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        },
         "unsupported_domain_wildcard": {
           "count": 4,
           "examples": [
@@ -828,67 +649,47 @@
         {
           "behavior": "domain",
           "path": "non_ip/my_tw.mrs",
-          "input_rules": 8
+          "input_rules": 9
         }
       ]
     },
     {
       "source": "non_ip/my_us.txt",
       "candidate_rules": 7,
-      "kept_domain_rules": 6,
+      "kept_domain_rules": 7,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "domain",
           "path": "non_ip/my_us.mrs",
-          "input_rules": 6
+          "input_rules": 7
         }
       ]
     },
     {
       "source": "non_ip/neteasemusic.txt",
       "candidate_rules": 3,
-      "kept_domain_rules": 2,
+      "kept_domain_rules": 3,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "domain",
           "path": "non_ip/neteasemusic.mrs",
-          "input_rules": 2
+          "input_rules": 3
         }
       ]
     },
     {
       "source": "non_ip/reject-drop.txt",
       "candidate_rules": 32,
-      "kept_domain_rules": 30,
+      "kept_domain_rules": 31,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 2,
+      "dropped_rules": 1,
       "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        },
         "unsupported_domain_wildcard": {
           "count": 1,
           "examples": [
@@ -900,23 +701,17 @@
         {
           "behavior": "domain",
           "path": "non_ip/reject-drop.mrs",
-          "input_rules": 30
+          "input_rules": 31
         }
       ]
     },
     {
       "source": "non_ip/reject-no-drop.txt",
       "candidate_rules": 45,
-      "kept_domain_rules": 35,
+      "kept_domain_rules": 36,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 10,
+      "dropped_rules": 9,
       "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        },
         "unsupported_domain_wildcard": {
           "count": 7,
           "examples": [
@@ -937,39 +732,32 @@
         {
           "behavior": "domain",
           "path": "non_ip/reject-no-drop.mrs",
-          "input_rules": 35
+          "input_rules": 36
         }
       ]
     },
     {
       "source": "non_ip/reject-url-regex.txt",
       "candidate_rules": 1,
-      "kept_domain_rules": 0,
+      "kept_domain_rules": 1,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
+      "dropped_rules": 0,
+      "dropped": {},
+      "outputs": [
+        {
+          "behavior": "domain",
+          "path": "non_ip/reject-url-regex.mrs",
+          "input_rules": 1
         }
-      },
-      "outputs": []
+      ]
     },
     {
       "source": "non_ip/reject.txt",
       "candidate_rules": 371,
-      "kept_domain_rules": 160,
+      "kept_domain_rules": 161,
       "kept_ipcidr_rules": 51,
-      "dropped_rules": 160,
+      "dropped_rules": 159,
       "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        },
         "unsupported_domain_wildcard": {
           "count": 15,
           "examples": [
@@ -991,7 +779,7 @@
         {
           "behavior": "domain",
           "path": "non_ip/reject.mrs",
-          "input_rules": 160
+          "input_rules": 161
         },
         {
           "behavior": "ipcidr",
@@ -1003,16 +791,10 @@
     {
       "source": "non_ip/sogouinput.txt",
       "candidate_rules": 13,
-      "kept_domain_rules": 9,
+      "kept_domain_rules": 10,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 4,
+      "dropped_rules": 3,
       "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        },
         "unsupported_rule_type:PROCESS-NAME": {
           "count": 3,
           "examples": [
@@ -1026,23 +808,17 @@
         {
           "behavior": "domain",
           "path": "non_ip/sogouinput.mrs",
-          "input_rules": 9
+          "input_rules": 10
         }
       ]
     },
     {
       "source": "non_ip/stream.txt",
       "candidate_rules": 287,
-      "kept_domain_rules": 258,
+      "kept_domain_rules": 259,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 29,
+      "dropped_rules": 28,
       "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        },
         "unsupported_rule_type:DOMAIN-KEYWORD": {
           "count": 14,
           "examples": [
@@ -1064,7 +840,7 @@
         {
           "behavior": "domain",
           "path": "non_ip/stream.mrs",
-          "input_rules": 258
+          "input_rules": 259
         }
       ]
     },
@@ -1099,16 +875,10 @@
     {
       "source": "non_ip/stream_eu.txt",
       "candidate_rules": 9,
-      "kept_domain_rules": 6,
+      "kept_domain_rules": 7,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 3,
+      "dropped_rules": 2,
       "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        },
         "unsupported_rule_type:DOMAIN-KEYWORD": {
           "count": 2,
           "examples": [
@@ -1121,23 +891,17 @@
         {
           "behavior": "domain",
           "path": "non_ip/stream_eu.mrs",
-          "input_rules": 6
+          "input_rules": 7
         }
       ]
     },
     {
       "source": "non_ip/stream_hk.txt",
       "candidate_rules": 35,
-      "kept_domain_rules": 27,
+      "kept_domain_rules": 28,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 8,
+      "dropped_rules": 7,
       "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        },
         "unsupported_rule_type:DOMAIN-KEYWORD": {
           "count": 2,
           "examples": [
@@ -1158,67 +922,47 @@
         {
           "behavior": "domain",
           "path": "non_ip/stream_hk.mrs",
-          "input_rules": 27
+          "input_rules": 28
         }
       ]
     },
     {
       "source": "non_ip/stream_jp.txt",
       "candidate_rules": 26,
-      "kept_domain_rules": 25,
+      "kept_domain_rules": 26,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "domain",
           "path": "non_ip/stream_jp.mrs",
-          "input_rules": 25
+          "input_rules": 26
         }
       ]
     },
     {
       "source": "non_ip/stream_kr.txt",
       "candidate_rules": 3,
-      "kept_domain_rules": 2,
+      "kept_domain_rules": 3,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "domain",
           "path": "non_ip/stream_kr.mrs",
-          "input_rules": 2
+          "input_rules": 3
         }
       ]
     },
     {
       "source": "non_ip/stream_tw.txt",
       "candidate_rules": 35,
-      "kept_domain_rules": 33,
+      "kept_domain_rules": 34,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 2,
+      "dropped_rules": 1,
       "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        },
         "unsupported_rule_type:PROCESS-NAME": {
           "count": 1,
           "examples": [
@@ -1230,23 +974,17 @@
         {
           "behavior": "domain",
           "path": "non_ip/stream_tw.mrs",
-          "input_rules": 33
+          "input_rules": 34
         }
       ]
     },
     {
       "source": "non_ip/stream_us.txt",
       "candidate_rules": 44,
-      "kept_domain_rules": 42,
+      "kept_domain_rules": 43,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 2,
+      "dropped_rules": 1,
       "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        },
         "unsupported_rule_type:PROCESS-NAME": {
           "count": 1,
           "examples": [
@@ -1258,45 +996,32 @@
         {
           "behavior": "domain",
           "path": "non_ip/stream_us.mrs",
-          "input_rules": 42
+          "input_rules": 43
         }
       ]
     },
     {
       "source": "non_ip/telegram.txt",
       "candidate_rules": 15,
-      "kept_domain_rules": 14,
+      "kept_domain_rules": 15,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "domain",
           "path": "non_ip/telegram.mrs",
-          "input_rules": 14
+          "input_rules": 15
         }
       ]
     },
     {
       "source": "ip/ai.txt",
       "candidate_rules": 444,
-      "kept_domain_rules": 0,
+      "kept_domain_rules": 1,
       "kept_ipcidr_rules": 442,
-      "dropped_rules": 2,
+      "dropped_rules": 1,
       "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        },
         "unsupported_rule_type:IP-ASN": {
           "count": 1,
           "examples": [
@@ -1309,65 +1034,66 @@
           "behavior": "ipcidr",
           "path": "ip/ai.mrs",
           "input_rules": 442
+        },
+        {
+          "behavior": "domain",
+          "path": "ip/ai_domain.mrs",
+          "input_rules": 1
         }
       ]
     },
     {
       "source": "ip/apple_services.txt",
       "candidate_rules": 11,
-      "kept_domain_rules": 0,
+      "kept_domain_rules": 1,
       "kept_ipcidr_rules": 10,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "ipcidr",
           "path": "ip/apple_services.mrs",
           "input_rules": 10
+        },
+        {
+          "behavior": "domain",
+          "path": "ip/apple_services_domain.mrs",
+          "input_rules": 1
         }
       ]
     },
     {
       "source": "ip/cdn.txt",
       "candidate_rules": 4,
-      "kept_domain_rules": 0,
+      "kept_domain_rules": 1,
       "kept_ipcidr_rules": 3,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "ipcidr",
           "path": "ip/cdn.mrs",
           "input_rules": 3
+        },
+        {
+          "behavior": "domain",
+          "path": "ip/cdn_domain.mrs",
+          "input_rules": 1
         }
       ]
     },
     {
       "source": "ip/china_ip.txt",
-      "candidate_rules": 3890,
+      "candidate_rules": 3888,
       "kept_domain_rules": 0,
-      "kept_ipcidr_rules": 3890,
+      "kept_ipcidr_rules": 3888,
       "dropped_rules": 0,
       "dropped": {},
       "outputs": [
         {
           "behavior": "ipcidr",
           "path": "ip/china_ip.mrs",
-          "input_rules": 3890
+          "input_rules": 3888
         }
       ]
     },
@@ -1389,104 +1115,90 @@
     {
       "source": "ip/domestic.txt",
       "candidate_rules": 3,
-      "kept_domain_rules": 0,
+      "kept_domain_rules": 1,
       "kept_ipcidr_rules": 2,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "ipcidr",
           "path": "ip/domestic.mrs",
           "input_rules": 2
+        },
+        {
+          "behavior": "domain",
+          "path": "ip/domestic_domain.mrs",
+          "input_rules": 1
         }
       ]
     },
     {
       "source": "ip/download.txt",
       "candidate_rules": 12,
-      "kept_domain_rules": 0,
+      "kept_domain_rules": 1,
       "kept_ipcidr_rules": 11,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "ipcidr",
           "path": "ip/download.mrs",
           "input_rules": 11
+        },
+        {
+          "behavior": "domain",
+          "path": "ip/download_domain.mrs",
+          "input_rules": 1
         }
       ]
     },
     {
       "source": "ip/lan.txt",
       "candidate_rules": 12,
-      "kept_domain_rules": 0,
+      "kept_domain_rules": 1,
       "kept_ipcidr_rules": 11,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "ipcidr",
           "path": "ip/lan.mrs",
           "input_rules": 11
+        },
+        {
+          "behavior": "domain",
+          "path": "ip/lan_domain.mrs",
+          "input_rules": 1
         }
       ]
     },
     {
       "source": "ip/neteasemusic.txt",
       "candidate_rules": 18,
-      "kept_domain_rules": 0,
+      "kept_domain_rules": 1,
       "kept_ipcidr_rules": 17,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "ipcidr",
           "path": "ip/neteasemusic.mrs",
           "input_rules": 17
+        },
+        {
+          "behavior": "domain",
+          "path": "ip/neteasemusic_domain.mrs",
+          "input_rules": 1
         }
       ]
     },
     {
       "source": "ip/reject.txt",
       "candidate_rules": 778,
-      "kept_domain_rules": 0,
+      "kept_domain_rules": 1,
       "kept_ipcidr_rules": 762,
-      "dropped_rules": 16,
+      "dropped_rules": 15,
       "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        },
         "unsupported_rule_type:IP-ASN": {
           "count": 15,
           "examples": [
@@ -1501,28 +1213,31 @@
           "behavior": "ipcidr",
           "path": "ip/reject.mrs",
           "input_rules": 762
+        },
+        {
+          "behavior": "domain",
+          "path": "ip/reject_domain.mrs",
+          "input_rules": 1
         }
       ]
     },
     {
       "source": "ip/stream.txt",
       "candidate_rules": 20,
-      "kept_domain_rules": 0,
+      "kept_domain_rules": 1,
       "kept_ipcidr_rules": 19,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "ipcidr",
           "path": "ip/stream.mrs",
           "input_rules": 19
+        },
+        {
+          "behavior": "domain",
+          "path": "ip/stream_domain.mrs",
+          "input_rules": 1
         }
       ]
     },
@@ -1545,98 +1260,92 @@
     {
       "source": "ip/stream_eu.txt",
       "candidate_rules": 1,
-      "kept_domain_rules": 0,
+      "kept_domain_rules": 1,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
+      "dropped_rules": 0,
+      "dropped": {},
+      "outputs": [
+        {
+          "behavior": "domain",
+          "path": "ip/stream_eu_domain.mrs",
+          "input_rules": 1
         }
-      },
-      "outputs": []
+      ]
     },
     {
       "source": "ip/stream_hk.txt",
       "candidate_rules": 1,
-      "kept_domain_rules": 0,
+      "kept_domain_rules": 1,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
+      "dropped_rules": 0,
+      "dropped": {},
+      "outputs": [
+        {
+          "behavior": "domain",
+          "path": "ip/stream_hk_domain.mrs",
+          "input_rules": 1
         }
-      },
-      "outputs": []
+      ]
     },
     {
       "source": "ip/stream_jp.txt",
       "candidate_rules": 1,
-      "kept_domain_rules": 0,
+      "kept_domain_rules": 1,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
+      "dropped_rules": 0,
+      "dropped": {},
+      "outputs": [
+        {
+          "behavior": "domain",
+          "path": "ip/stream_jp_domain.mrs",
+          "input_rules": 1
         }
-      },
-      "outputs": []
+      ]
     },
     {
       "source": "ip/stream_kr.txt",
       "candidate_rules": 1,
-      "kept_domain_rules": 0,
+      "kept_domain_rules": 1,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
+      "dropped_rules": 0,
+      "dropped": {},
+      "outputs": [
+        {
+          "behavior": "domain",
+          "path": "ip/stream_kr_domain.mrs",
+          "input_rules": 1
         }
-      },
-      "outputs": []
+      ]
     },
     {
       "source": "ip/stream_tw.txt",
       "candidate_rules": 1,
-      "kept_domain_rules": 0,
+      "kept_domain_rules": 1,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
+      "dropped_rules": 0,
+      "dropped": {},
+      "outputs": [
+        {
+          "behavior": "domain",
+          "path": "ip/stream_tw_domain.mrs",
+          "input_rules": 1
         }
-      },
-      "outputs": []
+      ]
     },
     {
       "source": "ip/stream_us.txt",
       "candidate_rules": 1,
-      "kept_domain_rules": 0,
+      "kept_domain_rules": 1,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
+      "dropped_rules": 0,
+      "dropped": {},
+      "outputs": [
+        {
+          "behavior": "domain",
+          "path": "ip/stream_us_domain.mrs",
+          "input_rules": 1
         }
-      },
-      "outputs": []
+      ]
     },
     {
       "source": "ip/telegram.txt",
@@ -1663,16 +1372,10 @@
     {
       "source": "ip/telegram_asn.txt",
       "candidate_rules": 6,
-      "kept_domain_rules": 0,
+      "kept_domain_rules": 1,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 6,
+      "dropped_rules": 5,
       "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        },
         "unsupported_rule_type:IP-ASN": {
           "count": 5,
           "examples": [
@@ -1682,27 +1385,31 @@
           ]
         }
       },
-      "outputs": []
+      "outputs": [
+        {
+          "behavior": "domain",
+          "path": "ip/telegram_asn_domain.mrs",
+          "input_rules": 1
+        }
+      ]
     },
     {
       "source": "ip/teleproto.txt",
       "candidate_rules": 15,
-      "kept_domain_rules": 0,
+      "kept_domain_rules": 1,
       "kept_ipcidr_rules": 14,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-          ]
-        }
-      },
+      "dropped_rules": 0,
+      "dropped": {},
       "outputs": [
         {
           "behavior": "ipcidr",
           "path": "ip/teleproto.mrs",
           "input_rules": 14
+        },
+        {
+          "behavior": "domain",
+          "path": "ip/teleproto_domain.mrs",
+          "input_rules": 1
         }
       ]
     }
