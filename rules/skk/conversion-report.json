@@ -2,8 +2,8 @@
   "schema_version": 1,
   "summary": {
     "source_files": 71,
-    "candidate_rules": 406189,
-    "kept_domain_rules": 399120,
+    "candidate_rules": 654890,
+    "kept_domain_rules": 647821,
     "kept_ipcidr_rules": 6654,
     "dropped_rules": 415,
     "mrs_files": 79
@@ -26,8 +26,8 @@
     },
     {
       "source": "domainset/cdn.txt",
-      "candidate_rules": 4699,
-      "kept_domain_rules": 4699,
+      "candidate_rules": 4700,
+      "kept_domain_rules": 4700,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -35,7 +35,7 @@
         {
           "behavior": "domain",
           "path": "domainset/cdn.mrs",
-          "input_rules": 4699
+          "input_rules": 4700
         }
       ]
     },
@@ -108,8 +108,8 @@
     },
     {
       "source": "domainset/reject.txt",
-      "candidate_rules": 149079,
-      "kept_domain_rules": 149079,
+      "candidate_rules": 149208,
+      "kept_domain_rules": 149208,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -117,14 +117,14 @@
         {
           "behavior": "domain",
           "path": "domainset/reject.mrs",
-          "input_rules": 149079
+          "input_rules": 149208
         }
       ]
     },
     {
       "source": "domainset/reject_extra.txt",
-      "candidate_rules": 95591,
-      "kept_domain_rules": 95591,
+      "candidate_rules": 359217,
+      "kept_domain_rules": 359217,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -132,14 +132,14 @@
         {
           "behavior": "domain",
           "path": "domainset/reject_extra.mrs",
-          "input_rules": 95591
+          "input_rules": 359217
         }
       ]
     },
     {
       "source": "domainset/reject_phishing.txt",
-      "candidate_rules": 140590,
-      "kept_domain_rules": 140590,
+      "candidate_rules": 125531,
+      "kept_domain_rules": 125531,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -147,7 +147,7 @@
         {
           "behavior": "domain",
           "path": "domainset/reject_phishing.mrs",
-          "input_rules": 140590
+          "input_rules": 125531
         }
       ]
     },
@@ -713,8 +713,8 @@
     },
     {
       "source": "non_ip/reject-no-drop.txt",
-      "candidate_rules": 45,
-      "kept_domain_rules": 36,
+      "candidate_rules": 51,
+      "kept_domain_rules": 42,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 9,
       "dropped": {
@@ -738,7 +738,7 @@
         {
           "behavior": "domain",
           "path": "non_ip/reject-no-drop.mrs",
-          "input_rules": 36
+          "input_rules": 42
         }
       ]
     },
@@ -759,8 +759,8 @@
     },
     {
       "source": "non_ip/reject.txt",
-      "candidate_rules": 370,
-      "kept_domain_rules": 160,
+      "candidate_rules": 368,
+      "kept_domain_rules": 158,
       "kept_ipcidr_rules": 51,
       "dropped_rules": 159,
       "dropped": {
@@ -785,7 +785,7 @@
         {
           "behavior": "domain",
           "path": "non_ip/reject.mrs",
-          "input_rules": 160
+          "input_rules": 158
         },
         {
           "behavior": "ipcidr",
