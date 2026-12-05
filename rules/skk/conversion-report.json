@@ -2,9 +2,9 @@
   "schema_version": 1,
   "summary": {
     "source_files": 71,
-    "candidate_rules": 655572,
-    "kept_domain_rules": 648502,
-    "kept_ipcidr_rules": 6655,
+    "candidate_rules": 655718,
+    "kept_domain_rules": 648632,
+    "kept_ipcidr_rules": 6671,
     "dropped_rules": 415,
     "mrs_files": 79
   },
@@ -26,8 +26,8 @@
     },
     {
       "source": "domainset/cdn.txt",
-      "candidate_rules": 4700,
-      "kept_domain_rules": 4700,
+      "candidate_rules": 4701,
+      "kept_domain_rules": 4701,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -35,7 +35,7 @@
         {
           "behavior": "domain",
           "path": "domainset/cdn.mrs",
-          "input_rules": 4700
+          "input_rules": 4701
         }
       ]
     },
@@ -108,8 +108,8 @@
     },
     {
       "source": "domainset/reject.txt",
-      "candidate_rules": 149303,
-      "kept_domain_rules": 149303,
+      "candidate_rules": 149228,
+      "kept_domain_rules": 149228,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -117,14 +117,14 @@
         {
           "behavior": "domain",
           "path": "domainset/reject.mrs",
-          "input_rules": 149303
+          "input_rules": 149228
         }
       ]
     },
     {
       "source": "domainset/reject_extra.txt",
-      "candidate_rules": 359110,
-      "kept_domain_rules": 359110,
+      "candidate_rules": 359312,
+      "kept_domain_rules": 359312,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -132,14 +132,14 @@
         {
           "behavior": "domain",
           "path": "domainset/reject_extra.mrs",
-          "input_rules": 359110
+          "input_rules": 359312
         }
       ]
     },
     {
       "source": "domainset/reject_phishing.txt",
-      "candidate_rules": 126217,
-      "kept_domain_rules": 126217,
+      "candidate_rules": 126219,
+      "kept_domain_rules": 126219,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -147,7 +147,7 @@
         {
           "behavior": "domain",
           "path": "domainset/reject_phishing.mrs",
-          "input_rules": 126217
+          "input_rules": 126219
         }
       ]
     },
@@ -1023,9 +1023,9 @@
     },
     {
       "source": "ip/ai.txt",
-      "candidate_rules": 577,
+      "candidate_rules": 593,
       "kept_domain_rules": 1,
-      "kept_ipcidr_rules": 575,
+      "kept_ipcidr_rules": 591,
       "dropped_rules": 1,
       "dropped": {
         "unsupported_rule_type:IP-ASN": {
@@ -1039,7 +1039,7 @@
         {
           "behavior": "ipcidr",
           "path": "ip/ai.mrs",
-          "input_rules": 575
+          "input_rules": 591
         },
         {
           "behavior": "domain",
