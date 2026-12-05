@@ -2,9 +2,9 @@
   "schema_version": 1,
   "summary": {
     "source_files": 71,
-    "candidate_rules": 655718,
-    "kept_domain_rules": 648632,
-    "kept_ipcidr_rules": 6671,
+    "candidate_rules": 655645,
+    "kept_domain_rules": 648557,
+    "kept_ipcidr_rules": 6673,
     "dropped_rules": 415,
     "mrs_files": 79
   },
@@ -26,8 +26,8 @@
     },
     {
       "source": "domainset/cdn.txt",
-      "candidate_rules": 4701,
-      "kept_domain_rules": 4701,
+      "candidate_rules": 4704,
+      "kept_domain_rules": 4704,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -35,7 +35,7 @@
         {
           "behavior": "domain",
           "path": "domainset/cdn.mrs",
-          "input_rules": 4701
+          "input_rules": 4704
         }
       ]
     },
@@ -108,8 +108,8 @@
     },
     {
       "source": "domainset/reject.txt",
-      "candidate_rules": 149228,
-      "kept_domain_rules": 149228,
+      "candidate_rules": 149398,
+      "kept_domain_rules": 149398,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -117,7 +117,7 @@
         {
           "behavior": "domain",
           "path": "domainset/reject.mrs",
-          "input_rules": 149228
+          "input_rules": 149398
         }
       ]
     },
@@ -138,8 +138,8 @@
     },
     {
       "source": "domainset/reject_phishing.txt",
-      "candidate_rules": 126219,
-      "kept_domain_rules": 126219,
+      "candidate_rules": 125970,
+      "kept_domain_rules": 125970,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -147,7 +147,7 @@
         {
           "behavior": "domain",
           "path": "domainset/reject_phishing.mrs",
-          "input_rules": 126219
+          "input_rules": 125970
         }
       ]
     },
@@ -384,8 +384,8 @@
     },
     {
       "source": "non_ip/domestic_cdn.txt",
-      "candidate_rules": 46,
-      "kept_domain_rules": 45,
+      "candidate_rules": 47,
+      "kept_domain_rules": 46,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 1,
       "dropped": {
@@ -400,7 +400,7 @@
         {
           "behavior": "domain",
           "path": "non_ip/domestic_cdn.mrs",
-          "input_rules": 45
+          "input_rules": 46
         }
       ]
     },
@@ -1090,31 +1090,31 @@
     },
     {
       "source": "ip/china_ip.txt",
-      "candidate_rules": 3880,
+      "candidate_rules": 3879,
       "kept_domain_rules": 0,
-      "kept_ipcidr_rules": 3880,
+      "kept_ipcidr_rules": 3879,
       "dropped_rules": 0,
       "dropped": {},
       "outputs": [
         {
           "behavior": "ipcidr",
           "path": "ip/china_ip.mrs",
-          "input_rules": 3880
+          "input_rules": 3879
         }
       ]
     },
     {
       "source": "ip/china_ip_ipv6.txt",
-      "candidate_rules": 1284,
+      "candidate_rules": 1287,
       "kept_domain_rules": 0,
-      "kept_ipcidr_rules": 1284,
+      "kept_ipcidr_rules": 1287,
       "dropped_rules": 0,
       "dropped": {},
       "outputs": [
         {
           "behavior": "ipcidr",
           "path": "ip/china_ip_ipv6.mrs",
-          "input_rules": 1284
+          "input_rules": 1287
         }
       ]
     },
