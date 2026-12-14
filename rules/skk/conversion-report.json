@@ -2,9 +2,9 @@
   "schema_version": 1,
   "summary": {
     "source_files": 71,
-    "candidate_rules": 662164,
-    "kept_domain_rules": 654816,
-    "kept_ipcidr_rules": 6927,
+    "candidate_rules": 660584,
+    "kept_domain_rules": 653238,
+    "kept_ipcidr_rules": 6925,
     "dropped_rules": 421,
     "mrs_files": 80
   },
@@ -108,8 +108,8 @@
     },
     {
       "source": "domainset/reject.txt",
-      "candidate_rules": 148600,
-      "kept_domain_rules": 148600,
+      "candidate_rules": 148682,
+      "kept_domain_rules": 148682,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -117,14 +117,14 @@
         {
           "behavior": "domain",
           "path": "domainset/reject.mrs",
-          "input_rules": 148600
+          "input_rules": 148682
         }
       ]
     },
     {
       "source": "domainset/reject_extra.txt",
-      "candidate_rules": 364237,
-      "kept_domain_rules": 364237,
+      "candidate_rules": 362574,
+      "kept_domain_rules": 362574,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -132,14 +132,14 @@
         {
           "behavior": "domain",
           "path": "domainset/reject_extra.mrs",
-          "input_rules": 364237
+          "input_rules": 362574
         }
       ]
     },
     {
       "source": "domainset/reject_phishing.txt",
-      "candidate_rules": 128064,
-      "kept_domain_rules": 128064,
+      "candidate_rules": 128067,
+      "kept_domain_rules": 128067,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -147,7 +147,7 @@
         {
           "behavior": "domain",
           "path": "domainset/reject_phishing.mrs",
-          "input_rules": 128064
+          "input_rules": 128067
         }
       ]
     },
@@ -1090,16 +1090,16 @@
     },
     {
       "source": "ip/china_ip.txt",
-      "candidate_rules": 3865,
+      "candidate_rules": 3863,
       "kept_domain_rules": 0,
-      "kept_ipcidr_rules": 3865,
+      "kept_ipcidr_rules": 3863,
       "dropped_rules": 0,
       "dropped": {},
       "outputs": [
         {
           "behavior": "ipcidr",
           "path": "ip/china_ip.mrs",
-          "input_rules": 3865
+          "input_rules": 3863
         }
       ]
     },
