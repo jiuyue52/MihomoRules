@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
   "summary": {
-    "source_files": 71,
-    "candidate_rules": 665911,
-    "kept_domain_rules": 658571,
-    "kept_ipcidr_rules": 6919,
-    "dropped_rules": 421,
-    "mrs_files": 80
+    "source_files": 70,
+    "candidate_rules": 667367,
+    "kept_domain_rules": 660032,
+    "kept_ipcidr_rules": 6916,
+    "dropped_rules": 419,
+    "mrs_files": 59
   },
   "files": [
     {
       "source": "domainset/apple_cdn.txt",
-      "candidate_rules": 160,
-      "kept_domain_rules": 160,
+      "candidate_rules": 159,
+      "kept_domain_rules": 159,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -20,14 +20,14 @@
         {
           "behavior": "domain",
           "path": "domainset/apple_cdn.mrs",
-          "input_rules": 160
+          "input_rules": 159
         }
       ]
     },
     {
       "source": "domainset/cdn.txt",
-      "candidate_rules": 4704,
-      "kept_domain_rules": 4704,
+      "candidate_rules": 4703,
+      "kept_domain_rules": 4703,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -35,36 +35,14 @@
         {
           "behavior": "domain",
           "path": "domainset/cdn.mrs",
-          "input_rules": 4704
-        }
-      ]
-    },
-    {
-      "source": "domainset/clash_fake_ip_filter.txt",
-      "candidate_rules": 27,
-      "kept_domain_rules": 26,
-      "kept_ipcidr_rules": 0,
-      "dropped_rules": 1,
-      "dropped": {
-        "skk_marker": {
-          "count": 1,
-          "examples": [
-            "this_ruleset_is_made_by_sukkaw.ruleset.skk.moe"
-          ]
-        }
-      },
-      "outputs": [
-        {
-          "behavior": "domain",
-          "path": "domainset/clash_fake_ip_filter.mrs",
-          "input_rules": 26
+          "input_rules": 4703
         }
       ]
     },
     {
       "source": "domainset/download.txt",
-      "candidate_rules": 1972,
-      "kept_domain_rules": 1972,
+      "candidate_rules": 1971,
+      "kept_domain_rules": 1971,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -72,14 +50,14 @@
         {
           "behavior": "domain",
           "path": "domainset/download.mrs",
-          "input_rules": 1972
+          "input_rules": 1971
         }
       ]
     },
     {
       "source": "domainset/game-download.txt",
-      "candidate_rules": 53,
-      "kept_domain_rules": 53,
+      "candidate_rules": 52,
+      "kept_domain_rules": 52,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -87,14 +65,14 @@
         {
           "behavior": "domain",
           "path": "domainset/game-download.mrs",
-          "input_rules": 53
+          "input_rules": 52
         }
       ]
     },
     {
       "source": "domainset/icloud_private_relay.txt",
-      "candidate_rules": 7,
-      "kept_domain_rules": 7,
+      "candidate_rules": 6,
+      "kept_domain_rules": 6,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -102,14 +80,14 @@
         {
           "behavior": "domain",
           "path": "domainset/icloud_private_relay.mrs",
-          "input_rules": 7
+          "input_rules": 6
         }
       ]
     },
     {
       "source": "domainset/reject.txt",
-      "candidate_rules": 151572,
-      "kept_domain_rules": 151572,
+      "candidate_rules": 151653,
+      "kept_domain_rules": 151653,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -117,14 +95,14 @@
         {
           "behavior": "domain",
           "path": "domainset/reject.mrs",
-          "input_rules": 151572
+          "input_rules": 151653
         }
       ]
     },
     {
       "source": "domainset/reject_extra.txt",
-      "candidate_rules": 364097,
-      "kept_domain_rules": 364097,
+      "candidate_rules": 365064,
+      "kept_domain_rules": 365064,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -132,14 +110,14 @@
         {
           "behavior": "domain",
           "path": "domainset/reject_extra.mrs",
-          "input_rules": 364097
+          "input_rules": 365064
         }
       ]
     },
     {
       "source": "domainset/reject_phishing.txt",
-      "candidate_rules": 128984,
-      "kept_domain_rules": 128984,
+      "candidate_rules": 129481,
+      "kept_domain_rules": 129481,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -147,7 +125,7 @@
         {
           "behavior": "domain",
           "path": "domainset/reject_phishing.mrs",
-          "input_rules": 128984
+          "input_rules": 129481
         }
       ]
     },
@@ -162,17 +140,11 @@
     },
     {
       "source": "domainset/speedtest.txt",
-      "candidate_rules": 3570,
+      "candidate_rules": 3569,
       "kept_domain_rules": 3565,
       "kept_ipcidr_rules": 0,
-      "dropped_rules": 5,
+      "dropped_rules": 4,
       "dropped": {
-        "duplicate_domain": {
-          "count": 1,
-          "examples": [
-            "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
-          ]
-        },
         "skk_marker": {
           "count": 4,
           "examples": [
@@ -192,16 +164,16 @@
     },
     {
       "source": "non_ip/ai.txt",
-      "candidate_rules": 60,
-      "kept_domain_rules": 58,
+      "candidate_rules": 59,
+      "kept_domain_rules": 57,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 2,
       "dropped": {
         "unsupported_rule_type:DOMAIN-KEYWORD": {
           "count": 2,
           "examples": [
-            "DOMAIN-KEYWORD,openai",
-            "DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com"
+            "DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com",
+            "DOMAIN-KEYWORD,openai"
           ]
         }
       },
@@ -209,7 +181,7 @@
         {
           "behavior": "domain",
           "path": "non_ip/ai.mrs",
-          "input_rules": 58
+          "input_rules": 57
         }
       ]
     },
@@ -224,8 +196,8 @@
     },
     {
       "source": "non_ip/apple_cn.txt",
-      "candidate_rules": 10,
-      "kept_domain_rules": 10,
+      "candidate_rules": 9,
+      "kept_domain_rules": 9,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -233,14 +205,14 @@
         {
           "behavior": "domain",
           "path": "non_ip/apple_cn.mrs",
-          "input_rules": 10
+          "input_rules": 9
         }
       ]
     },
     {
       "source": "non_ip/apple_intelligence.txt",
-      "candidate_rules": 6,
-      "kept_domain_rules": 6,
+      "candidate_rules": 5,
+      "kept_domain_rules": 5,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -248,23 +220,23 @@
         {
           "behavior": "domain",
           "path": "non_ip/apple_intelligence.mrs",
-          "input_rules": 6
+          "input_rules": 5
         }
       ]
     },
     {
       "source": "non_ip/apple_services.txt",
-      "candidate_rules": 26,
-      "kept_domain_rules": 17,
+      "candidate_rules": 25,
+      "kept_domain_rules": 16,
       "kept_ipcidr_rules": 1,
       "dropped_rules": 8,
       "dropped": {
         "unsupported_rule_type:PROCESS-NAME": {
           "count": 8,
           "examples": [
-            "PROCESS-NAME,com.apple.geod",
-            "PROCESS-NAME,mapspushd",
-            "PROCESS-NAME,com.apple.Maps"
+            "PROCESS-NAME,CoreLocationAgent",
+            "PROCESS-NAME,WeatherWidget",
+            "PROCESS-NAME,apsd"
           ]
         }
       },
@@ -272,7 +244,7 @@
         {
           "behavior": "domain",
           "path": "non_ip/apple_services.mrs",
-          "input_rules": 17
+          "input_rules": 16
         },
         {
           "behavior": "ipcidr",
@@ -283,25 +255,25 @@
     },
     {
       "source": "non_ip/cdn.txt",
-      "candidate_rules": 86,
-      "kept_domain_rules": 6,
+      "candidate_rules": 85,
+      "kept_domain_rules": 5,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 80,
       "dropped": {
         "unsupported_domain_wildcard": {
           "count": 60,
           "examples": [
-            "DOMAIN-WILDCARD,cdn.*.office.net",
-            "DOMAIN-WILDCARD,cdn.*.microsoft.com",
-            "DOMAIN-WILDCARD,cdn-*.microsoft.com"
+            "DOMAIN-WILDCARD,*-intake-*-datadoghq.com",
+            "DOMAIN-WILDCARD,*-intake.*.datadoghq.com",
+            "DOMAIN-WILDCARD,*.fsvod?.com"
           ]
         },
         "unsupported_rule_type:DOMAIN-KEYWORD": {
           "count": 20,
           "examples": [
-            "DOMAIN-KEYWORD,-files.gitbook.io",
-            "DOMAIN-KEYWORD,vod-adaptive.akamaized.net",
-            "DOMAIN-KEYWORD,web-assets.zendesk"
+            "DOMAIN-KEYWORD,-assets.dmm.co.jp",
+            "DOMAIN-KEYWORD,-assets.worldsex.com",
+            "DOMAIN-KEYWORD,-cdn.eporner.com"
           ]
         }
       },
@@ -309,29 +281,23 @@
         {
           "behavior": "domain",
           "path": "non_ip/cdn.mrs",
-          "input_rules": 6
+          "input_rules": 5
         }
       ]
     },
     {
       "source": "non_ip/cloudmounter.txt",
-      "candidate_rules": 1,
-      "kept_domain_rules": 1,
+      "candidate_rules": 0,
+      "kept_domain_rules": 0,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
-      "outputs": [
-        {
-          "behavior": "domain",
-          "path": "non_ip/cloudmounter.mrs",
-          "input_rules": 1
-        }
-      ]
+      "outputs": []
     },
     {
       "source": "non_ip/direct.txt",
-      "candidate_rules": 219,
-      "kept_domain_rules": 174,
+      "candidate_rules": 218,
+      "kept_domain_rules": 173,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 45,
       "dropped": {
@@ -339,16 +305,16 @@
           "count": 9,
           "examples": [
             "DOMAIN-KEYWORD,cnki.net",
-            "DOMAIN-KEYWORD,wanfangdata",
-            "DOMAIN-KEYWORD,pkulaw"
+            "DOMAIN-KEYWORD,deepdyve",
+            "DOMAIN-KEYWORD,els-cdn"
           ]
         },
         "unsupported_rule_type:PROCESS-NAME": {
           "count": 36,
           "examples": [
-            "PROCESS-NAME,v2ray",
-            "PROCESS-NAME,xray",
-            "PROCESS-NAME,ss-local"
+            "PROCESS-NAME,BaiduNetdisk_mac",
+            "PROCESS-NAME,BitComet",
+            "PROCESS-NAME,ClashX"
           ]
         }
       },
@@ -356,14 +322,14 @@
         {
           "behavior": "domain",
           "path": "non_ip/direct.mrs",
-          "input_rules": 174
+          "input_rules": 173
         }
       ]
     },
     {
       "source": "non_ip/domestic.txt",
-      "candidate_rules": 876,
-      "kept_domain_rules": 875,
+      "candidate_rules": 875,
+      "kept_domain_rules": 874,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 1,
       "dropped": {
@@ -378,14 +344,14 @@
         {
           "behavior": "domain",
           "path": "non_ip/domestic.mrs",
-          "input_rules": 875
+          "input_rules": 874
         }
       ]
     },
     {
       "source": "non_ip/domestic_cdn.txt",
-      "candidate_rules": 47,
-      "kept_domain_rules": 46,
+      "candidate_rules": 46,
+      "kept_domain_rules": 45,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 1,
       "dropped": {
@@ -400,38 +366,32 @@
         {
           "behavior": "domain",
           "path": "non_ip/domestic_cdn.mrs",
-          "input_rules": 46
+          "input_rules": 45
         }
       ]
     },
     {
       "source": "non_ip/download.txt",
-      "candidate_rules": 10,
-      "kept_domain_rules": 1,
+      "candidate_rules": 9,
+      "kept_domain_rules": 0,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 9,
       "dropped": {
         "unsupported_domain_wildcard": {
           "count": 9,
           "examples": [
-            "DOMAIN-WILDCARD,download*.mediafire.com",
-            "DOMAIN-WILDCARD,ftp.??.debian.org",
-            "DOMAIN-WILDCARD,ftp.??.freebsd.org"
+            "DOMAIN-WILDCARD,*.s3.*.backblazeb2.com",
+            "DOMAIN-WILDCARD,cdn-*.comaps.app",
+            "DOMAIN-WILDCARD,cdn-*.comaps.tech"
           ]
         }
       },
-      "outputs": [
-        {
-          "behavior": "domain",
-          "path": "non_ip/download.mrs",
-          "input_rules": 1
-        }
-      ]
+      "outputs": []
     },
     {
       "source": "non_ip/gitlab.txt",
-      "candidate_rules": 2,
-      "kept_domain_rules": 2,
+      "candidate_rules": 1,
+      "kept_domain_rules": 1,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -439,23 +399,23 @@
         {
           "behavior": "domain",
           "path": "non_ip/gitlab.mrs",
-          "input_rules": 2
+          "input_rules": 1
         }
       ]
     },
     {
       "source": "non_ip/global.txt",
-      "candidate_rules": 1278,
-      "kept_domain_rules": 1269,
+      "candidate_rules": 1277,
+      "kept_domain_rules": 1268,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 9,
       "dropped": {
         "unsupported_rule_type:DOMAIN-KEYWORD": {
           "count": 9,
           "examples": [
-            "DOMAIN-KEYWORD,google",
             "DOMAIN-KEYWORD,blogspot",
-            "DOMAIN-KEYWORD,facebook"
+            "DOMAIN-KEYWORD,browserleaks",
+            "DOMAIN-KEYWORD,discord"
           ]
         }
       },
@@ -463,7 +423,7 @@
         {
           "behavior": "domain",
           "path": "non_ip/global.mrs",
-          "input_rules": 1269
+          "input_rules": 1268
         }
       ]
     },
@@ -478,8 +438,8 @@
     },
     {
       "source": "non_ip/lan.txt",
-      "candidate_rules": 50,
-      "kept_domain_rules": 50,
+      "candidate_rules": 49,
+      "kept_domain_rules": 49,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -487,14 +447,14 @@
         {
           "behavior": "domain",
           "path": "non_ip/lan.mrs",
-          "input_rules": 50
+          "input_rules": 49
         }
       ]
     },
     {
       "source": "non_ip/microsoft.txt",
-      "candidate_rules": 84,
-      "kept_domain_rules": 81,
+      "candidate_rules": 83,
+      "kept_domain_rules": 80,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 3,
       "dropped": {
@@ -502,8 +462,8 @@
           "count": 3,
           "examples": [
             "DOMAIN-KEYWORD,1drv",
-            "DOMAIN-KEYWORD,microsoft",
-            "DOMAIN-KEYWORD,hotmail"
+            "DOMAIN-KEYWORD,hotmail",
+            "DOMAIN-KEYWORD,microsoft"
           ]
         }
       },
@@ -511,14 +471,14 @@
         {
           "behavior": "domain",
           "path": "non_ip/microsoft.mrs",
-          "input_rules": 81
+          "input_rules": 80
         }
       ]
     },
     {
       "source": "non_ip/microsoft_cdn.txt",
-      "candidate_rules": 48,
-      "kept_domain_rules": 48,
+      "candidate_rules": 47,
+      "kept_domain_rules": 47,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -526,14 +486,14 @@
         {
           "behavior": "domain",
           "path": "non_ip/microsoft_cdn.mrs",
-          "input_rules": 48
+          "input_rules": 47
         }
       ]
     },
     {
       "source": "non_ip/my_direct.txt",
-      "candidate_rules": 3,
-      "kept_domain_rules": 2,
+      "candidate_rules": 2,
+      "kept_domain_rules": 1,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 1,
       "dropped": {
@@ -548,14 +508,14 @@
         {
           "behavior": "domain",
           "path": "non_ip/my_direct.mrs",
-          "input_rules": 2
+          "input_rules": 1
         }
       ]
     },
     {
       "source": "non_ip/my_git.txt",
-      "candidate_rules": 8,
-      "kept_domain_rules": 8,
+      "candidate_rules": 7,
+      "kept_domain_rules": 7,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -563,12 +523,27 @@
         {
           "behavior": "domain",
           "path": "non_ip/my_git.mrs",
-          "input_rules": 8
+          "input_rules": 7
         }
       ]
     },
     {
       "source": "non_ip/my_plus.txt",
+      "candidate_rules": 15,
+      "kept_domain_rules": 15,
+      "kept_ipcidr_rules": 0,
+      "dropped_rules": 0,
+      "dropped": {},
+      "outputs": [
+        {
+          "behavior": "domain",
+          "path": "non_ip/my_plus.mrs",
+          "input_rules": 15
+        }
+      ]
+    },
+    {
+      "source": "non_ip/my_proxy.txt",
       "candidate_rules": 16,
       "kept_domain_rules": 16,
       "kept_ipcidr_rules": 0,
@@ -577,37 +552,22 @@
       "outputs": [
         {
           "behavior": "domain",
-          "path": "non_ip/my_plus.mrs",
+          "path": "non_ip/my_proxy.mrs",
           "input_rules": 16
         }
       ]
     },
     {
-      "source": "non_ip/my_proxy.txt",
-      "candidate_rules": 17,
-      "kept_domain_rules": 17,
-      "kept_ipcidr_rules": 0,
-      "dropped_rules": 0,
-      "dropped": {},
-      "outputs": [
-        {
-          "behavior": "domain",
-          "path": "non_ip/my_proxy.mrs",
-          "input_rules": 17
-        }
-      ]
-    },
-    {
       "source": "non_ip/my_reject.txt",
-      "candidate_rules": 55,
-      "kept_domain_rules": 45,
+      "candidate_rules": 54,
+      "kept_domain_rules": 44,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 10,
       "dropped": {
         "unsupported_rule_type:DOMAIN-KEYWORD": {
           "count": 4,
           "examples": [
-            "DOMAIN-KEYWORD,bahoom",
+            "DOMAIN-KEYWORD,-fin.meituan.com",
             "DOMAIN-KEYWORD,-flv.meituan.net",
             "DOMAIN-KEYWORD,-live.meituan.net"
           ]
@@ -621,9 +581,9 @@
         "unsupported_rule_type:PROCESS-NAME": {
           "count": 5,
           "examples": [
-            "PROCESS-NAME,Tencent Lemon",
-            "PROCESS-NAME,LemonMonitor",
-            "PROCESS-NAME,LemonDaemon"
+            "PROCESS-NAME,LemonAgent",
+            "PROCESS-NAME,LemonDaemon",
+            "PROCESS-NAME,LemonMonitor"
           ]
         }
       },
@@ -631,14 +591,14 @@
         {
           "behavior": "domain",
           "path": "non_ip/my_reject.mrs",
-          "input_rules": 45
+          "input_rules": 44
         }
       ]
     },
     {
       "source": "non_ip/my_tw.txt",
-      "candidate_rules": 13,
-      "kept_domain_rules": 9,
+      "candidate_rules": 12,
+      "kept_domain_rules": 8,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 4,
       "dropped": {
@@ -655,14 +615,14 @@
         {
           "behavior": "domain",
           "path": "non_ip/my_tw.mrs",
-          "input_rules": 9
+          "input_rules": 8
         }
       ]
     },
     {
       "source": "non_ip/my_us.txt",
-      "candidate_rules": 7,
-      "kept_domain_rules": 7,
+      "candidate_rules": 6,
+      "kept_domain_rules": 6,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -670,14 +630,14 @@
         {
           "behavior": "domain",
           "path": "non_ip/my_us.mrs",
-          "input_rules": 7
+          "input_rules": 6
         }
       ]
     },
     {
       "source": "non_ip/neteasemusic.txt",
-      "candidate_rules": 3,
-      "kept_domain_rules": 3,
+      "candidate_rules": 2,
+      "kept_domain_rules": 2,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -685,14 +645,14 @@
         {
           "behavior": "domain",
           "path": "non_ip/neteasemusic.mrs",
-          "input_rules": 3
+          "input_rules": 2
         }
       ]
     },
     {
       "source": "non_ip/reject-drop.txt",
-      "candidate_rules": 32,
-      "kept_domain_rules": 31,
+      "candidate_rules": 31,
+      "kept_domain_rules": 30,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 1,
       "dropped": {
@@ -707,30 +667,30 @@
         {
           "behavior": "domain",
           "path": "non_ip/reject-drop.mrs",
-          "input_rules": 31
+          "input_rules": 30
         }
       ]
     },
     {
       "source": "non_ip/reject-no-drop.txt",
-      "candidate_rules": 51,
-      "kept_domain_rules": 42,
+      "candidate_rules": 50,
+      "kept_domain_rules": 41,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 9,
       "dropped": {
         "unsupported_domain_wildcard": {
           "count": 7,
           "examples": [
+            "DOMAIN-WILDCARD,dyp2p-*.douyucdn.cn",
             "DOMAIN-WILDCARD,p2p*.qq.com",
-            "DOMAIN-WILDCARD,p2p-*.douyucdn.cn",
-            "DOMAIN-WILDCARD,p2pchunk-*.douyucdn.cn"
+            "DOMAIN-WILDCARD,p2p-*.douyucdn.cn"
           ]
         },
         "unsupported_rule_type:DOMAIN-KEYWORD": {
           "count": 2,
           "examples": [
-            "DOMAIN-KEYWORD,-p2p.pull.yximgs.com",
-            "DOMAIN-KEYWORD,-p2p-v2.pull.yximgs.com"
+            "DOMAIN-KEYWORD,-p2p-v2.pull.yximgs.com",
+            "DOMAIN-KEYWORD,-p2p.pull.yximgs.com"
           ]
         }
       },
@@ -738,46 +698,40 @@
         {
           "behavior": "domain",
           "path": "non_ip/reject-no-drop.mrs",
-          "input_rules": 42
+          "input_rules": 41
         }
       ]
     },
     {
       "source": "non_ip/reject-url-regex.txt",
-      "candidate_rules": 1,
-      "kept_domain_rules": 1,
+      "candidate_rules": 0,
+      "kept_domain_rules": 0,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
-      "outputs": [
-        {
-          "behavior": "domain",
-          "path": "non_ip/reject-url-regex.mrs",
-          "input_rules": 1
-        }
-      ]
+      "outputs": []
     },
     {
       "source": "non_ip/reject.txt",
-      "candidate_rules": 375,
-      "kept_domain_rules": 158,
+      "candidate_rules": 374,
+      "kept_domain_rules": 157,
       "kept_ipcidr_rules": 51,
       "dropped_rules": 166,
       "dropped": {
         "unsupported_domain_wildcard": {
           "count": 15,
           "examples": [
-            "DOMAIN-WILDCARD,info.*.aleragroup.com",
-            "DOMAIN-WILDCARD,f-log*.grammarly.io",
-            "DOMAIN-WILDCARD,*.ad.*.prod.hosts.ooklaserver.net"
+            "DOMAIN-WILDCARD,*-pcdn-*.biliapi.net",
+            "DOMAIN-WILDCARD,*.ad.*.prod.hosts.ooklaserver.net",
+            "DOMAIN-WILDCARD,*.tracking.*.miui.com"
           ]
         },
         "unsupported_rule_type:DOMAIN-KEYWORD": {
           "count": 151,
           "examples": [
-            "DOMAIN-KEYWORD,.estream.",
-            "DOMAIN-KEYWORD,jshosting",
-            "DOMAIN-KEYWORD,hostingcloud"
+            "DOMAIN-KEYWORD,-ad.a.yximgs.com",
+            "DOMAIN-KEYWORD,-ad.ixigua.com",
+            "DOMAIN-KEYWORD,-ad.sm.cn"
           ]
         }
       },
@@ -785,7 +739,7 @@
         {
           "behavior": "domain",
           "path": "non_ip/reject.mrs",
-          "input_rules": 158
+          "input_rules": 157
         },
         {
           "behavior": "ipcidr",
@@ -796,8 +750,8 @@
     },
     {
       "source": "non_ip/sogouinput.txt",
-      "candidate_rules": 13,
-      "kept_domain_rules": 10,
+      "candidate_rules": 12,
+      "kept_domain_rules": 9,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 3,
       "dropped": {
@@ -805,8 +759,8 @@
           "count": 3,
           "examples": [
             "PROCESS-NAME,SogouInput",
-            "PROCESS-NAME,SogouTaskManager",
-            "PROCESS-NAME,SogouServices"
+            "PROCESS-NAME,SogouServices",
+            "PROCESS-NAME,SogouTaskManager"
           ]
         }
       },
@@ -814,31 +768,31 @@
         {
           "behavior": "domain",
           "path": "non_ip/sogouinput.mrs",
-          "input_rules": 10
+          "input_rules": 9
         }
       ]
     },
     {
       "source": "non_ip/stream.txt",
-      "candidate_rules": 290,
-      "kept_domain_rules": 262,
+      "candidate_rules": 289,
+      "kept_domain_rules": 261,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 28,
       "dropped": {
         "unsupported_rule_type:DOMAIN-KEYWORD": {
           "count": 14,
           "examples": [
-            "DOMAIN-KEYWORD,avoddashs",
-            "DOMAIN-KEYWORD,bbcfmt",
-            "DOMAIN-KEYWORD,uk-live"
+            "DOMAIN-KEYWORD,-spotify-com",
+            "DOMAIN-KEYWORD,-tiktokcdn-com",
+            "DOMAIN-KEYWORD,apiproxy-device-prod-nlb-"
           ]
         },
         "unsupported_rule_type:PROCESS-NAME": {
           "count": 14,
           "examples": [
             "PROCESS-NAME,com.amazon.avod.thirdpartyclient",
-            "PROCESS-NAME,tv",
-            "PROCESS-NAME,music"
+            "PROCESS-NAME,com.bstar.intl",
+            "PROCESS-NAME,com.hktve.viutv"
           ]
         }
       },
@@ -846,7 +800,7 @@
         {
           "behavior": "domain",
           "path": "non_ip/stream.mrs",
-          "input_rules": 262
+          "input_rules": 261
         }
       ]
     },
@@ -880,8 +834,8 @@
     },
     {
       "source": "non_ip/stream_eu.txt",
-      "candidate_rules": 9,
-      "kept_domain_rules": 7,
+      "candidate_rules": 8,
+      "kept_domain_rules": 6,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 2,
       "dropped": {
@@ -897,14 +851,14 @@
         {
           "behavior": "domain",
           "path": "non_ip/stream_eu.mrs",
-          "input_rules": 7
+          "input_rules": 6
         }
       ]
     },
     {
       "source": "non_ip/stream_hk.txt",
-      "candidate_rules": 35,
-      "kept_domain_rules": 28,
+      "candidate_rules": 34,
+      "kept_domain_rules": 27,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 7,
       "dropped": {
@@ -918,9 +872,9 @@
         "unsupported_rule_type:PROCESS-NAME": {
           "count": 5,
           "examples": [
-            "PROCESS-NAME,com.viu.pad",
-            "PROCESS-NAME,com.viu.phone",
-            "PROCESS-NAME,com.vuclip.viu"
+            "PROCESS-NAME,com.bstar.intl",
+            "PROCESS-NAME,com.hktve.viutv",
+            "PROCESS-NAME,com.viu.pad"
           ]
         }
       },
@@ -928,14 +882,14 @@
         {
           "behavior": "domain",
           "path": "non_ip/stream_hk.mrs",
-          "input_rules": 28
+          "input_rules": 27
         }
       ]
     },
     {
       "source": "non_ip/stream_jp.txt",
-      "candidate_rules": 26,
-      "kept_domain_rules": 26,
+      "candidate_rules": 25,
+      "kept_domain_rules": 25,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -943,14 +897,14 @@
         {
           "behavior": "domain",
           "path": "non_ip/stream_jp.mrs",
-          "input_rules": 26
+          "input_rules": 25
         }
       ]
     },
     {
       "source": "non_ip/stream_kr.txt",
-      "candidate_rules": 3,
-      "kept_domain_rules": 3,
+      "candidate_rules": 2,
+      "kept_domain_rules": 2,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -958,14 +912,14 @@
         {
           "behavior": "domain",
           "path": "non_ip/stream_kr.mrs",
-          "input_rules": 3
+          "input_rules": 2
         }
       ]
     },
     {
       "source": "non_ip/stream_tw.txt",
-      "candidate_rules": 35,
-      "kept_domain_rules": 34,
+      "candidate_rules": 34,
+      "kept_domain_rules": 33,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 1,
       "dropped": {
@@ -980,14 +934,14 @@
         {
           "behavior": "domain",
           "path": "non_ip/stream_tw.mrs",
-          "input_rules": 34
+          "input_rules": 33
         }
       ]
     },
     {
       "source": "non_ip/stream_us.txt",
-      "candidate_rules": 41,
-      "kept_domain_rules": 40,
+      "candidate_rules": 40,
+      "kept_domain_rules": 39,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 1,
       "dropped": {
@@ -1002,14 +956,14 @@
         {
           "behavior": "domain",
           "path": "non_ip/stream_us.mrs",
-          "input_rules": 40
+          "input_rules": 39
         }
       ]
     },
     {
       "source": "non_ip/telegram.txt",
-      "candidate_rules": 15,
-      "kept_domain_rules": 15,
+      "candidate_rules": 14,
+      "kept_domain_rules": 14,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -1017,14 +971,14 @@
         {
           "behavior": "domain",
           "path": "non_ip/telegram.mrs",
-          "input_rules": 15
+          "input_rules": 14
         }
       ]
     },
     {
       "source": "ip/ai.txt",
-      "candidate_rules": 855,
-      "kept_domain_rules": 1,
+      "candidate_rules": 854,
+      "kept_domain_rules": 0,
       "kept_ipcidr_rules": 853,
       "dropped_rules": 1,
       "dropped": {
@@ -1040,18 +994,13 @@
           "behavior": "ipcidr",
           "path": "ip/ai.mrs",
           "input_rules": 853
-        },
-        {
-          "behavior": "domain",
-          "path": "ip/ai_domain.mrs",
-          "input_rules": 1
         }
       ]
     },
     {
       "source": "ip/apple_services.txt",
-      "candidate_rules": 11,
-      "kept_domain_rules": 1,
+      "candidate_rules": 10,
+      "kept_domain_rules": 0,
       "kept_ipcidr_rules": 10,
       "dropped_rules": 0,
       "dropped": {},
@@ -1060,18 +1009,13 @@
           "behavior": "ipcidr",
           "path": "ip/apple_services.mrs",
           "input_rules": 10
-        },
-        {
-          "behavior": "domain",
-          "path": "ip/apple_services_domain.mrs",
-          "input_rules": 1
         }
       ]
     },
     {
       "source": "ip/cdn.txt",
-      "candidate_rules": 4,
-      "kept_domain_rules": 1,
+      "candidate_rules": 3,
+      "kept_domain_rules": 0,
       "kept_ipcidr_rules": 3,
       "dropped_rules": 0,
       "dropped": {},
@@ -1080,48 +1024,43 @@
           "behavior": "ipcidr",
           "path": "ip/cdn.mrs",
           "input_rules": 3
-        },
-        {
-          "behavior": "domain",
-          "path": "ip/cdn_domain.mrs",
-          "input_rules": 1
         }
       ]
     },
     {
       "source": "ip/china_ip.txt",
-      "candidate_rules": 3855,
+      "candidate_rules": 3854,
       "kept_domain_rules": 0,
-      "kept_ipcidr_rules": 3855,
+      "kept_ipcidr_rules": 3854,
       "dropped_rules": 0,
       "dropped": {},
       "outputs": [
         {
           "behavior": "ipcidr",
           "path": "ip/china_ip.mrs",
-          "input_rules": 3855
+          "input_rules": 3854
         }
       ]
     },
     {
       "source": "ip/china_ip_ipv6.txt",
-      "candidate_rules": 1293,
+      "candidate_rules": 1292,
       "kept_domain_rules": 0,
-      "kept_ipcidr_rules": 1293,
+      "kept_ipcidr_rules": 1292,
       "dropped_rules": 0,
       "dropped": {},
       "outputs": [
         {
           "behavior": "ipcidr",
           "path": "ip/china_ip_ipv6.mrs",
-          "input_rules": 1293
+          "input_rules": 1292
         }
       ]
     },
     {
       "source": "ip/domestic.txt",
-      "candidate_rules": 3,
-      "kept_domain_rules": 1,
+      "candidate_rules": 2,
+      "kept_domain_rules": 0,
       "kept_ipcidr_rules": 2,
       "dropped_rules": 0,
       "dropped": {},
@@ -1130,18 +1069,13 @@
           "behavior": "ipcidr",
           "path": "ip/domestic.mrs",
           "input_rules": 2
-        },
-        {
-          "behavior": "domain",
-          "path": "ip/domestic_domain.mrs",
-          "input_rules": 1
         }
       ]
     },
     {
       "source": "ip/download.txt",
-      "candidate_rules": 12,
-      "kept_domain_rules": 1,
+      "candidate_rules": 11,
+      "kept_domain_rules": 0,
       "kept_ipcidr_rules": 11,
       "dropped_rules": 0,
       "dropped": {},
@@ -1150,18 +1084,13 @@
           "behavior": "ipcidr",
           "path": "ip/download.mrs",
           "input_rules": 11
-        },
-        {
-          "behavior": "domain",
-          "path": "ip/download_domain.mrs",
-          "input_rules": 1
         }
       ]
     },
     {
       "source": "ip/lan.txt",
-      "candidate_rules": 12,
-      "kept_domain_rules": 1,
+      "candidate_rules": 11,
+      "kept_domain_rules": 0,
       "kept_ipcidr_rules": 11,
       "dropped_rules": 0,
       "dropped": {},
@@ -1170,18 +1099,13 @@
           "behavior": "ipcidr",
           "path": "ip/lan.mrs",
           "input_rules": 11
-        },
-        {
-          "behavior": "domain",
-          "path": "ip/lan_domain.mrs",
-          "input_rules": 1
         }
       ]
     },
     {
       "source": "ip/neteasemusic.txt",
-      "candidate_rules": 18,
-      "kept_domain_rules": 1,
+      "candidate_rules": 17,
+      "kept_domain_rules": 0,
       "kept_ipcidr_rules": 17,
       "dropped_rules": 0,
       "dropped": {},
@@ -1190,27 +1114,22 @@
           "behavior": "ipcidr",
           "path": "ip/neteasemusic.mrs",
           "input_rules": 17
-        },
-        {
-          "behavior": "domain",
-          "path": "ip/neteasemusic_domain.mrs",
-          "input_rules": 1
         }
       ]
     },
     {
       "source": "ip/reject.txt",
-      "candidate_rules": 781,
-      "kept_domain_rules": 1,
+      "candidate_rules": 780,
+      "kept_domain_rules": 0,
       "kept_ipcidr_rules": 765,
       "dropped_rules": 15,
       "dropped": {
         "unsupported_rule_type:IP-ASN": {
           "count": 15,
           "examples": [
-            "IP-ASN,1012",
             "IP-ASN,945",
-            "IP-ASN,401111"
+            "IP-ASN,1012",
+            "IP-ASN,5111"
           ]
         }
       },
@@ -1219,18 +1138,13 @@
           "behavior": "ipcidr",
           "path": "ip/reject.mrs",
           "input_rules": 765
-        },
-        {
-          "behavior": "domain",
-          "path": "ip/reject_domain.mrs",
-          "input_rules": 1
         }
       ]
     },
     {
       "source": "ip/stream.txt",
-      "candidate_rules": 20,
-      "kept_domain_rules": 1,
+      "candidate_rules": 19,
+      "kept_domain_rules": 0,
       "kept_ipcidr_rules": 19,
       "dropped_rules": 0,
       "dropped": {},
@@ -1239,11 +1153,6 @@
           "behavior": "ipcidr",
           "path": "ip/stream.mrs",
           "input_rules": 19
-        },
-        {
-          "behavior": "domain",
-          "path": "ip/stream_domain.mrs",
-          "input_rules": 1
         }
       ]
     },
@@ -1265,137 +1174,90 @@
     },
     {
       "source": "ip/stream_eu.txt",
-      "candidate_rules": 1,
-      "kept_domain_rules": 1,
+      "candidate_rules": 0,
+      "kept_domain_rules": 0,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
-      "outputs": [
-        {
-          "behavior": "domain",
-          "path": "ip/stream_eu_domain.mrs",
-          "input_rules": 1
-        }
-      ]
+      "outputs": []
     },
     {
       "source": "ip/stream_hk.txt",
-      "candidate_rules": 1,
-      "kept_domain_rules": 1,
+      "candidate_rules": 0,
+      "kept_domain_rules": 0,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
-      "outputs": [
-        {
-          "behavior": "domain",
-          "path": "ip/stream_hk_domain.mrs",
-          "input_rules": 1
-        }
-      ]
+      "outputs": []
     },
     {
       "source": "ip/stream_jp.txt",
-      "candidate_rules": 1,
-      "kept_domain_rules": 1,
+      "candidate_rules": 0,
+      "kept_domain_rules": 0,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
-      "outputs": [
-        {
-          "behavior": "domain",
-          "path": "ip/stream_jp_domain.mrs",
-          "input_rules": 1
-        }
-      ]
+      "outputs": []
     },
     {
       "source": "ip/stream_kr.txt",
-      "candidate_rules": 1,
-      "kept_domain_rules": 1,
+      "candidate_rules": 0,
+      "kept_domain_rules": 0,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
-      "outputs": [
-        {
-          "behavior": "domain",
-          "path": "ip/stream_kr_domain.mrs",
-          "input_rules": 1
-        }
-      ]
+      "outputs": []
     },
     {
       "source": "ip/stream_tw.txt",
-      "candidate_rules": 1,
-      "kept_domain_rules": 1,
+      "candidate_rules": 0,
+      "kept_domain_rules": 0,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
-      "outputs": [
-        {
-          "behavior": "domain",
-          "path": "ip/stream_tw_domain.mrs",
-          "input_rules": 1
-        }
-      ]
+      "outputs": []
     },
     {
       "source": "ip/stream_us.txt",
-      "candidate_rules": 1,
-      "kept_domain_rules": 1,
+      "candidate_rules": 0,
+      "kept_domain_rules": 0,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
-      "outputs": [
-        {
-          "behavior": "domain",
-          "path": "ip/stream_us_domain.mrs",
-          "input_rules": 1
-        }
-      ]
+      "outputs": []
     },
     {
       "source": "ip/telegram.txt",
-      "candidate_rules": 15,
-      "kept_domain_rules": 1,
-      "kept_ipcidr_rules": 14,
+      "candidate_rules": 13,
+      "kept_domain_rules": 0,
+      "kept_ipcidr_rules": 13,
       "dropped_rules": 0,
       "dropped": {},
       "outputs": [
         {
           "behavior": "ipcidr",
           "path": "ip/telegram.mrs",
-          "input_rules": 14
-        },
-        {
-          "behavior": "domain",
-          "path": "ip/telegram_domain.mrs",
-          "input_rules": 1
+          "input_rules": 13
         }
       ]
     },
     {
       "source": "ip/telegram_asn.txt",
-      "candidate_rules": 6,
-      "kept_domain_rules": 1,
+      "candidate_rules": 5,
+      "kept_domain_rules": 0,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 5,
       "dropped": {
         "unsupported_rule_type:IP-ASN": {
           "count": 5,
           "examples": [
-            "IP-ASN,62041",
-            "IP-ASN,62014",
-            "IP-ASN,59930"
+            "IP-ASN,44907",
+            "IP-ASN,59930",
+            "IP-ASN,62014"
           ]
         }
       },
-      "outputs": [
-        {
-          "behavior": "domain",
-          "path": "ip/telegram_asn_domain.mrs",
-          "input_rules": 1
-        }
-      ]
+      "outputs": []
     },
     {
       "source": "ip/teleproto.txt",
