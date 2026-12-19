@@ -2,8 +2,8 @@
   "schema_version": 1,
   "summary": {
     "source_files": 70,
-    "candidate_rules": 666942,
-    "kept_domain_rules": 659568,
+    "candidate_rules": 666488,
+    "kept_domain_rules": 659114,
     "kept_ipcidr_rules": 6955,
     "dropped_rules": 419,
     "mrs_files": 59
@@ -86,8 +86,8 @@
     },
     {
       "source": "domainset/reject.txt",
-      "candidate_rules": 151848,
-      "kept_domain_rules": 151848,
+      "candidate_rules": 151993,
+      "kept_domain_rules": 151993,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -95,14 +95,14 @@
         {
           "behavior": "domain",
           "path": "domainset/reject.mrs",
-          "input_rules": 151848
+          "input_rules": 151993
         }
       ]
     },
     {
       "source": "domainset/reject_extra.txt",
-      "candidate_rules": 364791,
-      "kept_domain_rules": 364791,
+      "candidate_rules": 364695,
+      "kept_domain_rules": 364695,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -110,14 +110,14 @@
         {
           "behavior": "domain",
           "path": "domainset/reject_extra.mrs",
-          "input_rules": 364791
+          "input_rules": 364695
         }
       ]
     },
     {
       "source": "domainset/reject_phishing.txt",
-      "candidate_rules": 129089,
-      "kept_domain_rules": 129089,
+      "candidate_rules": 128584,
+      "kept_domain_rules": 128584,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -125,7 +125,7 @@
         {
           "behavior": "domain",
           "path": "domainset/reject_phishing.mrs",
-          "input_rules": 129089
+          "input_rules": 128584
         }
       ]
     },
@@ -140,8 +140,8 @@
     },
     {
       "source": "domainset/speedtest.txt",
-      "candidate_rules": 3575,
-      "kept_domain_rules": 3571,
+      "candidate_rules": 3577,
+      "kept_domain_rules": 3573,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 4,
       "dropped": {
@@ -158,7 +158,7 @@
         {
           "behavior": "domain",
           "path": "domainset/speedtest.mrs",
-          "input_rules": 3571
+          "input_rules": 3573
         }
       ]
     },
