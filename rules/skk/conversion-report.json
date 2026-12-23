@@ -2,8 +2,8 @@
   "schema_version": 1,
   "summary": {
     "source_files": 70,
-    "candidate_rules": 666700,
-    "kept_domain_rules": 659335,
+    "candidate_rules": 667141,
+    "kept_domain_rules": 659776,
     "kept_ipcidr_rules": 6946,
     "dropped_rules": 419,
     "mrs_files": 59
@@ -86,8 +86,8 @@
     },
     {
       "source": "domainset/reject.txt",
-      "candidate_rules": 152430,
-      "kept_domain_rules": 152430,
+      "candidate_rules": 152321,
+      "kept_domain_rules": 152321,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -95,14 +95,14 @@
         {
           "behavior": "domain",
           "path": "domainset/reject.mrs",
-          "input_rules": 152430
+          "input_rules": 152321
         }
       ]
     },
     {
       "source": "domainset/reject_extra.txt",
-      "candidate_rules": 364884,
-      "kept_domain_rules": 364884,
+      "candidate_rules": 365405,
+      "kept_domain_rules": 365405,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -110,14 +110,14 @@
         {
           "behavior": "domain",
           "path": "domainset/reject_extra.mrs",
-          "input_rules": 364884
+          "input_rules": 365405
         }
       ]
     },
     {
       "source": "domainset/reject_phishing.txt",
-      "candidate_rules": 128177,
-      "kept_domain_rules": 128177,
+      "candidate_rules": 128203,
+      "kept_domain_rules": 128203,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -125,7 +125,7 @@
         {
           "behavior": "domain",
           "path": "domainset/reject_phishing.mrs",
-          "input_rules": 128177
+          "input_rules": 128203
         }
       ]
     },
@@ -328,8 +328,8 @@
     },
     {
       "source": "non_ip/domestic.txt",
-      "candidate_rules": 875,
-      "kept_domain_rules": 874,
+      "candidate_rules": 878,
+      "kept_domain_rules": 877,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 1,
       "dropped": {
@@ -344,7 +344,7 @@
         {
           "behavior": "domain",
           "path": "non_ip/domestic.mrs",
-          "input_rules": 874
+          "input_rules": 877
         }
       ]
     },
