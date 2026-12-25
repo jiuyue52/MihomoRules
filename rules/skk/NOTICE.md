@@ -5,7 +5,7 @@ published by [Sukka Ruleset](https://github.com/SukkaLab/ruleset.skk.moe).
 
 - Upstream commit: `538ae758f8416c9602fdffb0f175aa30b35c7434`
 - Clash tree: `ee168a26a6a930addc8b620f9465593aa5f409f5`
-- Converter: Mihomo `alpha-d3dadab`
+- Converter: Mihomo `alpha-500a0d7`
 - Most `domainset`, `non_ip`, and `ip` sources: AGPL-3.0
 - `ip/china_ip.mrs` and `ip/china_ip_ipv6.mrs`: CC BY-SA 2.0
 
