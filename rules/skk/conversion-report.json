@@ -2,9 +2,9 @@
   "schema_version": 1,
   "summary": {
     "source_files": 70,
-    "candidate_rules": 669875,
-    "kept_domain_rules": 662515,
-    "kept_ipcidr_rules": 6941,
+    "candidate_rules": 670456,
+    "kept_domain_rules": 663100,
+    "kept_ipcidr_rules": 6937,
     "dropped_rules": 419,
     "mrs_files": 59
   },
@@ -86,8 +86,8 @@
     },
     {
       "source": "domainset/reject.txt",
-      "candidate_rules": 156731,
-      "kept_domain_rules": 156731,
+      "candidate_rules": 156799,
+      "kept_domain_rules": 156799,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -95,14 +95,14 @@
         {
           "behavior": "domain",
           "path": "domainset/reject.mrs",
-          "input_rules": 156731
+          "input_rules": 156799
         }
       ]
     },
     {
       "source": "domainset/reject_extra.txt",
-      "candidate_rules": 364436,
-      "kept_domain_rules": 364436,
+      "candidate_rules": 364840,
+      "kept_domain_rules": 364840,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -110,14 +110,14 @@
         {
           "behavior": "domain",
           "path": "domainset/reject_extra.mrs",
-          "input_rules": 364436
+          "input_rules": 364840
         }
       ]
     },
     {
       "source": "domainset/reject_phishing.txt",
-      "candidate_rules": 127292,
-      "kept_domain_rules": 127292,
+      "candidate_rules": 127405,
+      "kept_domain_rules": 127405,
       "kept_ipcidr_rules": 0,
       "dropped_rules": 0,
       "dropped": {},
@@ -125,7 +125,7 @@
         {
           "behavior": "domain",
           "path": "domainset/reject_phishing.mrs",
-          "input_rules": 127292
+          "input_rules": 127405
         }
       ]
     },
@@ -226,9 +226,9 @@
     },
     {
       "source": "non_ip/apple_services.txt",
-      "candidate_rules": 25,
+      "candidate_rules": 29,
       "kept_domain_rules": 16,
-      "kept_ipcidr_rules": 1,
+      "kept_ipcidr_rules": 5,
       "dropped_rules": 8,
       "dropped": {
         "unsupported_rule_type:PROCESS-NAME": {
@@ -249,7 +249,7 @@
         {
           "behavior": "ipcidr",
           "path": "non_ip/apple_services_ipcidr.mrs",
-          "input_rules": 1
+          "input_rules": 5
         }
       ]
     },
@@ -1044,16 +1044,16 @@
     },
     {
       "source": "ip/china_ip_ipv6.txt",
-      "candidate_rules": 1312,
+      "candidate_rules": 1304,
       "kept_domain_rules": 0,
-      "kept_ipcidr_rules": 1312,
+      "kept_ipcidr_rules": 1304,
       "dropped_rules": 0,
       "dropped": {},
       "outputs": [
         {
           "behavior": "ipcidr",
           "path": "ip/china_ip_ipv6.mrs",
-          "input_rules": 1312
+          "input_rules": 1304
         }
       ]
     },
