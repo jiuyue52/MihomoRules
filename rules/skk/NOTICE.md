@@ -3,9 +3,9 @@
 These MRS files are generated from the Mihomo-compatible Clash output
 published by [Sukka Ruleset](https://github.com/SukkaLab/ruleset.skk.moe).
 
-- Upstream commit: `d97ee9c50ca4751fa803fe447f03528010804faa`
-- Clash tree: `dace2328e20b35eefa8ee74c4b1bfe8f3a2f5964`
-- Converter: Mihomo `alpha-5b0deda`
+- Upstream commit: `9026da8ea8c47f57828c4f60673ee351e36a4403`
+- Clash tree: `07887e4466222078330408f587348538554d612a`
+- Converter: Mihomo `alpha-795bfe3`
 - Most `domainset`, `non_ip`, and `ip` sources: AGPL-3.0
 - `ip/china_ip.mrs` and `ip/china_ip_ipv6.mrs`: CC BY-SA 2.0
 
